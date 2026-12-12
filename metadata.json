@@ -1,0 +1,6 @@
+{
+  "name": "CreaseFit",
+  "description": "Interactive cricket gear and English willow bat selector designed to match players with the ideal bat size, sweet spot, and complete protective kit.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
